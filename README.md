@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![nuclei](/static/nuclei-cover-image.png)
 
 <div align="center">
